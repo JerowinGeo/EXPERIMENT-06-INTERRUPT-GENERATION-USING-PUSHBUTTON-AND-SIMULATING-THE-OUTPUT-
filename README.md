@@ -123,4 +123,4 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_PIN)
 
  
 ## Result :
-Interfacing a push button and interrupt genrateion is simulated using proteus 
+Interfacing a push button and interrupt genrateion is simulated using proteus.
